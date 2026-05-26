@@ -15,11 +15,11 @@ export default function MainTitle({ locale }: Props) {
     <div className="md:text-left text-center">
       <h1
         className={title({
-          color: 'green',
+          color: 'violet',
           class: 'lg:text-7xl md:text-7xl sm:text-7xl text-7xl',
         })}
       >
-        UnitTCMS
+        RiverQase
       </h1>
       <br />
       <br />
@@ -41,7 +41,7 @@ export default function MainTitle({ locale }: Props) {
           showAnchorIcon
           as={NextUiLink}
           isExternal
-          href="https://kimatata.github.io/unittcms/docs/getstarted/selfhost"
+          href="/docs/getstarted/selfhost"
           aria-label="docs"
           color="primary"
           variant="bordered"
@@ -55,7 +55,7 @@ export default function MainTitle({ locale }: Props) {
           showAnchorIcon
           as={NextUiLink}
           isExternal
-          href="https://github.com/kimatata/unittcms"
+          href="https://github.com/nickhq/riverqase"
           aria-label="Github"
           color="primary"
           variant="bordered"

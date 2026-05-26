@@ -1,43 +1,43 @@
 <p align="center">
-  <a href="https://www.unittcms.org/en">
-    <img width="20%" src="https://raw.githubusercontent.com/kimatata/unittcms/refs/heads/main/frontend/public/favicon/icon-192.png" alt="UnitTCMS" />
-    <h1 align="center">UnitTCMS</h1>
+  <a href="https://www.riverqase.dev/en">
+    <img width="20%" src="./frontend/public/favicon/icon-192.png" alt="RiverQase" />
+    <h1 align="center">RiverQase</h1>
   </a>
 </p>
 </br>
 <p align="center">
-  <a href="https://github.com/kimatata/unittcms/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/kimatata/unittcms" alt="License">
+  <a href="https://github.com/nickhq/riverqase/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/nickhq/riverqase" alt="License">
   </a>
-  <a href="https://github.com/kimatata/unittcms/releases">
-    <img src="https://img.shields.io/github/v/release/kimatata/unittcms" alt="Release">
+  <a href="https://github.com/nickhq/riverqase/releases">
+    <img src="https://img.shields.io/github/v/release/nickhq/riverqase" alt="Release">
   </a>
 </p>
 
-UnitTCMS is an open source test case management system. The application is free and designed for self-hosted use. It can be used in environments with strict security requirements. For more information, please visit the demo site and docs.
+RiverQase is an open source test case management system. The application is free and designed for self-hosted use. It can be used in environments with strict security requirements. For more information, please visit the demo site and docs.
 
-[🧪Demo](https://www.unittcms.org)
+[Demo](https://www.riverqase.dev)
 
-[📘Docs](https://kimatata.github.io/unittcms/docs)
+[Docs](https://riverqase.dev/docs)
 
 ## Getting Started
 
 ```bash
-git clone https://github.com/kimatata/unittcms.git
+git clone https://github.com/nickhq/riverqase.git
 ```
 
 and start containers with the following command.
 
 ```bash
-cd unittcms
+cd riverqase
 docker-compose up --build
 ```
 
 You can access the app at `http://localhost:8000`
 
-[Looking for a non-Docker way?](https://kimatata.github.io/unittcms/docs/getstarted/from-source)
+[Looking for a non-Docker way?](https://riverqase.dev/docs/getstarted/from-source)
 
-## Why UnitTCMS
+## Why RiverQase
 
 There are many test case management tools available in the market, which can be categorized into proprietary and open-source solutions.
 
@@ -45,7 +45,7 @@ Proprietary tools often come with modern, user-friendly interfaces but tend to b
 
 There are also open-source tools, but many feature older user interfaces that involve frequent full page reloads, which can hinder usability.
 
-With these challenges in mind, I set out to develop a modern, user-friendly, open-source test case management tool that anyone can use for free in a secure, self-hosted environment.
+With these challenges in mind, we set out to develop a modern, user-friendly, open-source test case management tool that anyone can use for free in a secure, self-hosted environment.
 
 ## Features
 
@@ -81,7 +81,7 @@ Support team development by adding or removing members from projects. You can as
 
 ## Supported Languages
 
-UnitTCMS currently supports the following languages:
+RiverQase currently supports the following languages:
 
 - German (de)
 - English (en)
@@ -89,4 +89,4 @@ UnitTCMS currently supports the following languages:
 - Chinese (zh-CN)
 - Japanese (ja)
 
-If you would like to add support for another language, feel free to submit a pull request. For reference, you can see how Portuguese was added in [PR #260](https://github.com/kimatata/unittcms/pull/260).
+If you would like to add support for another language, feel free to submit a pull request.

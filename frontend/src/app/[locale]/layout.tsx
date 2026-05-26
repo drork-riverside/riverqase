@@ -11,11 +11,11 @@ import { fontSans } from '@/config/fonts';
 export async function generateMetadata({ params: { locale } }: { params: { locale: LocaleCodeType } }) {
   const headersList = headers();
   const host = headersList.get('host');
-  const isOfficialDomain = host === 'unittcms.org' ? true : false;
+  const isOfficialDomain = host === 'riverqase.dev' ? true : false;
   const t = await getTranslations({ locale, namespace: 'Header' });
 
   return {
-    title: `${t('title')} | UnitTCMS`,
+    title: `${t('title')} | RiverQase`,
     description: t('description'),
     icons: {
       icon: '/favicon/favicon.ico',
@@ -23,7 +23,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       apple: '/favicon/apple-touch-icon.png',
     },
     alternates: {
-      canonical: `https://www.unittcms.org/${locale}`,
+      canonical: `https://www.riverqase.dev/${locale}`,
     },
     robots: isOfficialDomain ? { index: true, follow: true } : { index: false, follow: true },
   };

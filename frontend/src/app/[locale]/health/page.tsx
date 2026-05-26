@@ -8,7 +8,7 @@ import { HealthMessages } from '@/types/health';
 export async function generateMetadata({ params: { locale } }: { params: { locale: LocaleCodeType } }) {
   const t = await getTranslations({ locale, namespace: 'Health' });
   return {
-    title: `${t('health_check')} | UnitTCMS`,
+    title: `${t('health_check')} | RiverQase`,
     robots: { index: false, follow: false },
   };
 }
@@ -21,7 +21,7 @@ export default function Page({ params }: PageType) {
     ok: t('ok'),
     error: t('error'),
     api_server: t('api_server'),
-    unittcms_version: t('unittcms_version'),
+    riverqase_version: t('unittcms_version'),
   };
 
   return (

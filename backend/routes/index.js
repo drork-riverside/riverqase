@@ -3,7 +3,7 @@ const router = express.Router();
 
 export default function () {
   router.get('/', (req, res) => {
-    res.send('This is UnitTCMS API server');
+    res.send('This is RiverQase API server');
   });
 
   return router;

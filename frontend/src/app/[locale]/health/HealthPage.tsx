@@ -61,7 +61,7 @@ export default function HealthPage({ messages, locale }: Props) {
           </TableHeader>
           <TableBody>
             <TableRow key="1">
-              <TableCell>{messages.unittcms_version}</TableCell>
+              <TableCell>{messages.riverqase_version}</TableCell>
               <TableCell>1.0.0-beta.28</TableCell>
             </TableRow>
             <TableRow key="2">

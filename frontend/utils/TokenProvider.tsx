@@ -15,7 +15,7 @@ import { logError } from './errorHandler';
 import { ProjectRoleType, TokenContextType, TokenType } from '@/types/user';
 import { TokenProps } from '@/types/user';
 import { useRouter, usePathname } from '@/src/i18n/routing';
-const LOCAL_STORAGE_KEY = 'unittcms-auth-token';
+const LOCAL_STORAGE_KEY = 'riverqase-auth-token';
 
 function storeTokenToLocalStorage(token: TokenType) {
   localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(token));

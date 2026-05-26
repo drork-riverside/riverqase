@@ -61,13 +61,13 @@ export default function HeaderNavbarMenu({ messages, locale }: Props) {
     commonLinks.push(
       {
         uid: 'docs',
-        href: 'https://kimatata.github.io/unittcms/docs/getstarted/selfhost',
+        href: '/docs/getstarted/selfhost',
         label: messages.docs,
         isExternal: true,
       },
       {
         uid: 'roadmap',
-        href: 'https://kimatata.github.io/unittcms/docs/roadmap/',
+        href: '/docs/roadmap/',
         label: messages.roadmap,
         isExternal: true,
       }
@@ -94,7 +94,7 @@ export default function HeaderNavbarMenu({ messages, locale }: Props) {
         <NavbarBrand as="li" className="gap-3 max-w-fit">
           <Link className="flex justify-start items-center gap-1" href="/" locale={locale}>
             <Image src="/favicon/icon-192.png" width={32} height={32} alt="Logo" />
-            <p className="font-bold text-inherit ms-1">UnitTCMS</p>
+            <p className="font-bold text-inherit ms-1">RiverQase</p>
           </Link>
         </NavbarBrand>
         {commonLinks.map((link) =>
@@ -130,7 +130,7 @@ export default function HeaderNavbarMenu({ messages, locale }: Props) {
       </NavbarContent>
 
       <NavbarContent className="basis-1 pl-4" justify="end">
-        <NextUiLink isExternal href="https://github.com/kimatata/unittcms" aria-label="Github">
+        <NextUiLink isExternal href="https://github.com/nickhq/riverqase" aria-label="Github">
           <GithubIcon className="text-default-500" />
         </NextUiLink>
         <ThemeSwitch />

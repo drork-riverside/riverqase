@@ -8,20 +8,20 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'UnitTCMS',
+  title: 'RiverQase',
   // tagline: 'Dinosaurs are cool',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://kimatata.github.io',
+  url: 'https://riverqase.dev',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/unittcms/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'kimatata', // Usually your GitHub org/user name.
-  projectName: 'unittcms', // Usually your repo name.
+  organizationName: 'nickhq', // Usually your GitHub org/user name.
+  projectName: 'riverqase', // Usually your repo name.
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -63,16 +63,16 @@ const config = {
       // Replace with your project's social card
       image: 'img/docusaurus-social-card.jpg',
       navbar: {
-        title: 'UnitTCMS',
+        title: 'RiverQase',
         logo: {
-          alt: 'UnitTCMS Logo',
+          alt: 'RiverQase Logo',
           src: 'img/icon-192.png',
         },
         items: [{ to: '/docs', label: 'Docs', position: 'left' }],
       },
       footer: {
         style: 'light',
-        copyright: `Copyright © ${new Date().getFullYear()} UnitTCMS. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} RiverQase. Built with Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,
